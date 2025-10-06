@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection App</title>
+</head>
+<body>
+    <h2>Fraud Detection Prediction</h2>
+    <form action="/predict" method="post">
+        <!-- Ganti sesuai jumlah fitur yang kamu pakai -->
+        <form action="/predict" method="post">
+    <input type="text" name="V14" placeholder="V14"><br>
+    <input type="text" name="V17" placeholder="V17"><br>
+    <input type="text" name="V20" placeholder="V20"><br>
+    <input type="text" name="V27" placeholder="V27"><br>
+    <input type="text" name="Amount" placeholder="Amount"><br>
+    <button type="submit">Predict</button>
+</form>
+
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
